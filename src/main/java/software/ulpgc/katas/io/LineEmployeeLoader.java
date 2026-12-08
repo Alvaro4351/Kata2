@@ -12,8 +12,8 @@ import java.util.List;
 
 public class LineEmployeeLoader implements EmployeeLoader{
 
-    public final InputStream input;
-    public final EmployeeDeserializer deserializer;
+    private final InputStream input;
+    private final EmployeeDeserializer deserializer;
 
     public LineEmployeeLoader(InputStream input, EmployeeDeserializer deserializer) {
         this.input = input;
@@ -39,7 +39,7 @@ public class LineEmployeeLoader implements EmployeeLoader{
         try{
             return deserializer.deserialize(line);
         } catch (InvalidRowException e){
-            throw new InvalidRowException("Linea" + lineNumber + ": ");
+            throw new InvalidRowException("Linea " + lineNumber + ": " + e.getMessage());
         }
     }
 }

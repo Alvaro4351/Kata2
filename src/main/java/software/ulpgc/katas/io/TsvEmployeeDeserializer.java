@@ -17,7 +17,7 @@ public class TsvEmployeeDeserializer implements EmployeeDeserializer {
     }
 
     private Employee deserialize(String[] fields) throws InvalidRowException {
-        checksColumnCount(fields);
+        checkColumnCount(fields);
         return new Employee(
                 fields[NAME],
                 requireText(fields[DEPARTMENT], "Department"),
@@ -25,9 +25,9 @@ public class TsvEmployeeDeserializer implements EmployeeDeserializer {
         );
     }
 
-    private void checksColumnCount(String[] fields) throws InvalidRowException {
+    private void checkColumnCount(String[] fields) throws InvalidRowException {
         if (fields.length != COLUMNS){
-            throw new InvalidRowException("se esperaban" + COLUMNS + " columnas");
+            throw new InvalidRowException("Se esperaban " + COLUMNS + " columnas y hay " + fields.length);
         }
     }
 
@@ -41,7 +41,7 @@ public class TsvEmployeeDeserializer implements EmployeeDeserializer {
 
     private String requireText(String value, String column) throws InvalidRowException {
         if (value.isBlank()){
-            throw new InvalidRowException("La columna" + column + " esta vacia");
+            throw new InvalidRowException("La columna " + column + " esta vacia");
         }
         return value;
     }
