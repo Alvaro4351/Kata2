@@ -1,10 +1,11 @@
 package software.ulpgc.katas;
 
-import software.ulpgc.katas.io.*;
+import software.ulpgc.katas.io.InvalidRowException;
+import software.ulpgc.katas.io.LineEmployeeLoader;
+import software.ulpgc.katas.io.TsvEmployeeDeserializer;
 import software.ulpgc.katas.model.DepartmentStatistics;
 import software.ulpgc.katas.model.Employee;
 import software.ulpgc.katas.stats.DepartmentSummarizer;
-import software.ulpgc.katas.stats.EmployeeSummarizer;
 import software.ulpgc.katas.view.StatisticsWriter;
 import software.ulpgc.katas.view.TextStatisticsWriter;
 
