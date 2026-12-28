@@ -19,7 +19,7 @@ public class LineEmployeeLoader implements EmployeeLoader{
 
     @Override
     public List<Employee> load() throws IOException {
-        return load(readlines());
+        return load(readLines());
     }
 
     private List<Employee> load(List<String> lines) {
@@ -37,7 +37,7 @@ public class LineEmployeeLoader implements EmployeeLoader{
         }
     }
 
-    private List<String> readlines() throws IOException {
+    private List<String> readLines() throws IOException {
         return new String(input.readAllBytes(), StandardCharsets.UTF_8).lines().toList();
     }
 }
