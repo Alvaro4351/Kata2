@@ -38,6 +38,7 @@ Each of these classes implements an interface (`EmployeeDeserializer`, `Employee
 
 ## Video
 
+https://youtu.be/W7wuGLV7lyM
 
 ## How the kata was repeated
 
