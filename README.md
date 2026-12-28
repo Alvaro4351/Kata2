@@ -8,14 +8,11 @@ The point of the kata is that the same code works no matter where the data comes
 
 ## How to build and run
 
-From the project root:
+1. Clone the repository and open the project folder in IntelliJ IDEA. It is a Maven project, so IntelliJ imports it automatically.
+2. Make sure the project uses JDK 21 (File > Project Structure > Project > SDK).
+3. Run the `Main` class (`src/main/java/software/ulpgc/katas/Main.java`) with the green Run button. IntelliJ compiles the project before running it.
 
-```
-mvn compile
-mvn exec:java -Dexec.mainClass=software.ulpgc.katas.Main
-```
-
-It can also be run from IntelliJ IDEA by running the `Main` class. It has to be run from the project root, because the paths of the input file and the output file are relative to it.
+The program has to be run with the project root as the working directory (the default in IntelliJ), because the paths of the input file and the output file are relative to it.
 
 When it runs, the summary of the local file is printed in the console and the summary of the URL is saved in `resumen.txt`.
 

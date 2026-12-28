@@ -19,7 +19,7 @@ public class Main {
 
     public static void main(String[] args) {
         fromFileToConsole();
-        formURLToFile();
+        fromURLToFile();
 
     }
 
@@ -31,7 +31,7 @@ public class Main {
         }
     }
 
-    private static void formURLToFile() {
+    private static void fromURLToFile() {
         try (InputStream input = URI.create(EMPLOYEES_URL).toURL().openStream();
              OutputStream output = new FileOutputStream(SUMMARY_FILE)){
                 process(input, output);
