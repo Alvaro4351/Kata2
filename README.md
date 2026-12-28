@@ -45,8 +45,8 @@ https://youtu.be/W7wuGLV7lyM
 The kata was done three times, each time from scratch in its own branch, starting from the same base commit on `master`. The structure was the same in all of them; only a small detail changed:
 
 - `repeticion-1`: reads from a file and writes to the console. Written with loops.
-- `repiticion-2`: reads from a URL and writes to a file. Apart from `Main`, the classes stayed the same, which showed that the design did not depend on the source or the destination.
-- `repiticion-3`: uses Java streams instead of loops, and `Main` uses both sources and both destinations. To use the exception inside the stream lambdas, `InvalidRowException` was changed to extend `RuntimeException`, so it is now caught explicitly in `Main`.
+- `repeticion-2`: reads from a URL and writes to a file. Apart from `Main`, the classes stayed the same, which showed that the design did not depend on the source or the destination.
+- `repeticion-3`: uses Java streams instead of loops, and `Main` uses both sources and both destinations. To use the exception inside the stream lambdas, `InvalidRowException` was changed to extend `RuntimeException`, so it is now caught explicitly in `Main`.
 
 The third repetition is the final version and is merged into `master`.
 
